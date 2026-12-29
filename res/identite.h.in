@@ -1,0 +1,26 @@
+// Produit par CMake à partir de config/identite.cmake. Ne pas modifier : changer config/identite.cmake.
+#pragma once
+
+// Nom officiel : vide tant qu'il n'est pas choisi. L'interface n'affiche alors aucun nom.
+#define IDENTITE_NOM         L"@APP_NOM@"
+// Nom affiché là où Windows en exige un : le nom officiel, sinon un libellé générique.
+#define IDENTITE_NOM_FR      L"@APP_NOM_FR@"
+#define IDENTITE_NOM_EN      L"@APP_NOM_EN@"
+#define IDENTITE_FICHIER     L"@APP_FICHIER@.exe"
+// Noms de fichier de l'exécutable dans des versions précédentes, sous le même identifiant. Liste terminée
+// par nullptr.
+#define IDENTITE_ANCIENS_FICHIERS @APP_ANCIENS_FICHIERS_CPP@
+// Libellés génériques : nom du raccourci créé par les versions publiées avant le nom officiel.
+#define IDENTITE_LIBELLE_FR  L"@APP_LIBELLE_FR@"
+#define IDENTITE_LIBELLE_EN  L"@APP_LIBELLE_EN@"
+// Identifiant technique stable : dossiers et inscriptions dans Windows. Jamais affiché.
+#define IDENTITE_ID          L"@APP_ID@"
+// Identifiants des versions précédentes, à reprendre. Liste terminée par nullptr.
+#define IDENTITE_ANCIENS_IDS @APP_ANCIENS_IDS_CPP@
+#define IDENTITE_EDITEUR     L"@APP_EDITEUR@"
+
+// Pour les ressources Windows (res/app.rc), en UTF-8.
+#define IDENTITE_RC_NOM      "@APP_NOM_FR@"
+#define IDENTITE_RC_FICHIER  "@APP_FICHIER@.exe"
+#define IDENTITE_RC_EDITEUR  "@APP_EDITEUR@"
+#define IDENTITE_RC_INTERNE  "@APP_FICHIER@"

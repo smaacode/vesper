@@ -1,0 +1,12 @@
+Licence de l'application
+© 2026 Vesper V3. Tous droits réservés.
+
+Le code source, l'exécutable, le nom et le logo de cette application appartiennent à son auteur.
+Sauf autorisation écrite de l'auteur, il est interdit de les copier, de les modifier, de les
+redistribuer ou de les vendre, en tout ou en partie.
+
+L'application est fournie en l'état, sans garantie d'aucune sorte. L'utilisateur est seul responsable
+de son utilisation, et en particulier du respect du règlement des jeux et des serveurs, qui peuvent
+interdire les macros.
+
+Les composants tiers restent soumis à leur propre licence : voir LICENCES-TIERCES.txt.

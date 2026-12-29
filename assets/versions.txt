@@ -1,0 +1,163 @@
+# Historique des versions de l'application, affiché dans la page Mises à jour.
+#
+# À chaque nouvelle version : ajouter son bloc en haut, puis donner le même numéro dans
+# CMakeLists.txt. La compilation s'arrête si les deux ne correspondent pas.
+#
+#   MAJEUR.MINEUR.CORRECTIF AAAA-MM-JJ
+#   rubrique : ajouts, améliorations, corrections, performances, interface, sécurité ou retraits
+#     fr La modification, en français
+#     en La même, en anglais
+#
+# Numérotation : 3.0.0 pour une refonte, 2.3.0 pour de nouvelles fonctions, 2.2.1 pour un petit ajout ou des
+# corrections.
+# N'inscrire que ce qui a réellement changé.
+
+3.1.0 2026-12-29
+améliorations
+  fr L'application s'ouvre directement et fonctionne entièrement hors ligne : ni compte, ni code, ni connexion
+  en The application opens right away and works entirely offline: no account, no code, no connection
+interface
+  fr L'écran de chargement ne dure plus que le temps de son animation, et un clic ou une touche le passe
+  en The loading screen lasts only as long as its animation; a click or a key skips it
+  fr Animations réduites : plus d'écran de chargement
+  en Reduced animations: no loading screen any more
+
+3.0.0 2026-12-24
+ajouts
+  fr Touche de départ : la macro peut commencer par n'importe laquelle de ses quatre touches, D Z Q S au lieu de Z Q S D par exemple
+  en Start key: the macro can begin with any of its four keys, for example D W A S instead of W A S D
+  fr Elle se choisit d'un clic sur une touche de la séquence, à l'accueil, ou dans le menu d'une touche du clavier virtuel
+  en Pick it with a click on a key of the sequence on the home page, or from the menu of a key on the virtual keyboard
+  fr Un point rouge la marque ; elle est propre à chaque profil, et le sens de la macro ne la change pas
+  en A red dot marks it; each profile has its own, and reversing the macro does not change it
+  fr Changée pendant que la macro joue, elle sert au lancement suivant, sans interrompre l'exécution en cours
+  en Changed while the macro plays, it applies from the next start, without interrupting the current run
+améliorations
+  fr Mise à jour d'une version installée : l'ancien fichier macro-clavier.exe et son raccourci sont remplacés par ceux de Vesper V3
+  en Updating an installed version: the former macro-clavier.exe file and its shortcut are replaced by those of Vesper V3
+interface
+  fr L'application porte désormais son nom officiel : Vesper V3
+  en The application now carries its official name: Vesper V3
+
+2.2.1 2026-12-18
+ajouts
+  fr Bouton à flèche tournante qui inverse le sens de la macro : Z Q S D devient Z D S Q
+  en Turning arrow button that reverses the macro: W A S D becomes W D S A
+  fr Le sens est propre à chaque profil et peut changer pendant que la macro joue
+  en Each profile has its own direction, which can change while the macro plays
+corrections
+  fr Page Clavier ouverte en pleine macro : « ordre incorrect » ne s'affiche plus à tort
+  en Keyboard page opened while the macro plays: no more false “wrong order”
+  fr Accueil : un long raccourci d'arrêt d'urgence ne recouvre plus le texte voisin
+  en Home: a long emergency stop shortcut no longer covers the text beside it
+
+2.2.0 2026-12-18
+améliorations
+  fr Réglages, profils, installation et lancement avec Windows des versions précédentes repris automatiquement
+  en Settings, profiles, installation and start with Windows from earlier versions carried over automatically
+corrections
+  fr Le changement de thème s'applique aussi quand les animations sont coupées dans Windows
+  en Switching themes now also works when animations are turned off in Windows
+interface
+  fr Nouvel écran de chargement : le logo dans un anneau de points
+  en New loading screen: the logo inside a ring of dots
+  fr Ancien nom de l'application retiré partout
+  en Former application name removed everywhere
+
+2.1.0 2026-12-17
+ajouts
+  fr Profils : en créer, renommer, dupliquer, supprimer, importer, exporter, et passer de l'un à l'autre d'un raccourci
+  en Profiles: create, rename, duplicate, delete, import, export, and switch between them with a shortcut
+  fr Touches de déplacement personnalisables, et lettres AZERTY ou QWERTY au choix
+  en Movement keys of your choice, with AZERTY or QWERTY letters
+  fr Clavier virtuel : rôle de chaque touche, appuis en direct, et test de la macro sans lancer de jeu
+  en Virtual keyboard: role of each key, live key presses, and a macro test that needs no game
+  fr Fréquence et régularité mesurées pendant que la macro joue
+  en Rate and regularity measured while the macro plays
+  fr Interface en français ou en anglais, thème automatique, opacité, premier plan et accueil compact
+  en Interface in French or English, automatic theme, opacity, always on top and compact home
+  fr Zone de notification, lancement avec Windows et notifications au choix
+  en Notification area, start with Windows and notifications, all optional
+  fr Page Mises à jour : les notes de toutes les versions, consultables hors ligne
+  en Updates page: the notes of every version, readable offline
+  fr Page Diagnostic : ce que l'application consomme, et l'intégrité de ses fichiers
+  en Diagnostics page: what the application uses, and the integrity of its files
+  fr Installation facultative dans Windows, désinstallation standard ou complète, et Hard Reset
+  en Optional installation in Windows, standard or complete uninstall, and Hard Reset
+améliorations
+  fr Un conflit de touches est cherché dans tous les profils, et celui qui est en cause est nommé
+  en Key conflicts are looked for in every profile, and the profile at fault is named
+  fr Chaque catégorie de réglages se rétablit séparément
+  en Each category of settings can be reset on its own
+interface
+  fr Paramètres répartis en sept sections
+  en Settings split into seven sections
+  fr Animations complètes, réduites ou coupées
+  en Full, reduced or no animations
+sécurité
+  fr La macro s'arrête d'elle-même si Windows refuse ses touches, et le signale
+  en The macro stops by itself if Windows refuses its keys, and says so
+  fr Macro en pause pendant le verrouillage de Windows
+  en Macro paused while Windows is locked
+  fr Récapitulatif avant toute suppression, puis vérification qu'il ne reste rien de l'application
+  en Summary before anything is deleted, then a check that nothing of the application is left
+
+2.0.1 2026-12-17
+corrections
+  fr L'application démarre de nouveau sous Windows : la 2.0.0 était refusée avec l'erreur 0xc000007b
+  en The application starts on Windows again: 2.0.0 was rejected with error 0xc000007b
+sécurité
+  fr Un exécutable que Windows refuserait ne peut plus être produit : la compilation s'arrête avant
+  en An executable that Windows would reject can no longer be produced: the build stops first
+
+2.0.0 2026-12-17
+ajouts
+  fr Thèmes sombre et clair, enregistrés avec les autres réglages
+  en Dark and light themes, saved with the other settings
+  fr Pages Accueil, Paramètres et Crédits, accessibles depuis un menu
+  en Home, Settings and Credits pages, reached from a menu
+  fr Écran de chargement animé, qu'un clic ou une touche passe
+  en Animated loading screen, skipped with a click or a key
+  fr Licences des composants lisibles dans l'application
+  en Component licences readable inside the application
+améliorations
+  fr Toute l'interface s'utilise au clavier
+  en The whole interface works with the keyboard
+  fr Les touches simulées sont revérifiées au retour d'un verrouillage ou d'une invite administrateur
+  en Simulated keys are checked again after a lock screen or an administrator prompt
+corrections
+  fr Une valeur vide dans le fichier de réglages ne fait plus lire la ligne suivante
+  en An empty value in the settings file no longer makes the next line be read in its place
+performances
+  fr Aucun dessin ni réveil du processeur quand rien ne bouge
+  en No drawing and no processor wake-up while nothing moves
+  fr La carte graphique reste libre pour le jeu : l'interface ne s'en sert plus
+  en The graphics card is left to the game: the interface no longer uses it
+interface
+  fr Nouvelle fenêtre horizontale, avec la police Schibsted Grotesk
+  en New horizontal window, set in Schibsted Grotesk
+sécurité
+  fr Un fichier DLL piégé posé à côté de l'exécutable n'est plus chargé
+  en A booby-trapped DLL placed next to the executable is no longer loaded
+  fr Un faux message envoyé par un autre programme ne peut plus faire planter l'application
+  en A forged message from another program can no longer crash the application
+
+1.0.0 2026-12-17
+ajouts
+  fr Séquence Z Q S D jouée en boucle tant que la touche choisie est maintenue
+  en Z Q S D sequence (W A S D on a QWERTY keyboard) looped while the chosen key is held
+  fr Touche de strafe au choix : clavier, clic droit, molette ou bouton latéral de la souris
+  en Strafe key of your choice: keyboard, right click, wheel or side mouse button
+  fr Modes Always On et Toggle
+  en Always On and Toggle modes
+  fr Vitesse réglable de 20 à 300 ms, avec une alerte sous 80 ms
+  en Adjustable speed from 20 to 300 ms, with a warning under 80 ms
+  fr Arrêt d'urgence, même si l'interface est figée
+  en Emergency stop, even if the interface is frozen
+  fr Réglages enregistrés automatiquement
+  en Settings saved automatically
+sécurité
+  fr Touches relâchées à l'arrêt, à la fermeture et en cas de plantage
+  en Keys released when stopping, when closing and after a crash
+  fr Conflits entre raccourcis refusés
+  en Conflicting shortcuts refused
