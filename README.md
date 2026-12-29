@@ -14,15 +14,14 @@ Elle fonctionne entièrement hors ligne : ni compte, ni code, ni connexion, ni p
 | savoir ce qui a été essayé, et ce qui ne l'a pas été | [docs/rapport-de-tests.md](docs/rapport-de-tests.md) |
 | savoir ce qui a changé d'une version à l'autre | [docs/changelog.md](docs/changelog.md) |
 
-## Utiliser
+## Télécharger et utiliser
 
-Ce dépôt contient les sources. Compilez-les d'abord, voir « Compiler » : le programme est ensuite dans `dist`.
+1. Téléchargez l'archive `.zip` de la [dernière version](../../releases/latest), puis extrayez-la.
+2. Lancez `VesperV3.exe`. Il n'est pas signé : Windows SmartScreen peut demander une confirmation, voir « En cas de problème ».
+3. Validez l'avertissement, puis appuyez sur la touche de strafe voulue : clavier, clic droit, molette ou bouton latéral de la souris.
+4. Maintenez cette touche. La macro s'arrête dès que vous la relâchez.
 
-1. Lancez `VesperV3.exe`. Tant que l'exécutable n'est pas signé, Windows SmartScreen peut demander une confirmation.
-2. Validez l'avertissement, puis appuyez sur la touche de strafe voulue : clavier, clic droit, molette ou bouton latéral de la souris.
-3. Maintenez cette touche. La macro s'arrête dès que vous la relâchez.
-
-Tout changement s'applique et s'enregistre aussitôt.
+Tout changement s'applique et s'enregistre aussitôt. Vous pouvez aussi compiler le programme vous-même, voir « Compiler ».
 
 ### Profils
 
@@ -242,7 +241,7 @@ Pour contrôler la macro chez vous, `build.bat /test` produit `build\tests\temoi
 - **Windows propose les touches rémanentes** : c'est le raccourci des cinq appuis sur Shift. Il se désactive dans Paramètres, Accessibilité, Clavier.
 - **Lancer avec Windows ne fait rien** : Windows permet de couper ce lancement dans Paramètres, Applications, Démarrage. La page Avancé le signale.
 - **L'antivirus réagit** : un programme récent, non signé, qui écoute le clavier et envoie des frappes ressemble à un logiciel malveillant pour une analyse automatique. Compilez-le vous-même ou vérifiez l'empreinte SHA-256, puis signalez le fichier à l'éditeur de l'antivirus. Pour Windows Defender : [formulaire de Microsoft](https://www.microsoft.com/wdsi/filesubmission). Ne désactivez pas l'antivirus et n'essayez pas de contourner l'alerte.
-- **« Windows a protégé votre ordinateur »** : c'est SmartScreen, qui ne connaît pas encore le fichier. Ce n'est pas une détection de virus. La question peut revenir une fois après l'installation : la copie installée garde la marque « venu d'Internet ».
+- **« Windows a protégé votre ordinateur »** : c'est SmartScreen, qui ne connaît pas encore le fichier. Ce n'est pas une détection de virus. Contrôlez l'empreinte du fichier avant de continuer, voir la fin de [SECURITE.md](SECURITE.md). La question peut revenir une fois après l'installation : la copie installée garde la marque « venu d'Internet ».
 
 ## Licence
 

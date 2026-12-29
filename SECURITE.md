@@ -86,7 +86,8 @@ Aucun problème ouvert à ce jour. Les points qui n'ont pas pu être vérifiés 
 
 Les sources sont publiques, donc n'importe qui peut en distribuer une copie modifiée. Pour être sûr de ce que vous lancez :
 
-- compilez vous-même : avec les mêmes sources et le même compilateur, l'exécutable est identique au bit près ;
-- ou comparez l'empreinte SHA-256 du fichier à celle de votre propre compilation.
+- téléchargez-le seulement depuis la [page des versions](../../releases) de ce dépôt ;
+- contrôlez son empreinte : `certutil -hashfile VesperV3.exe SHA256` doit afficher celle du [rapport de tests](docs/rapport-de-tests.md) ;
+- ou compilez-le vous-même : avec les mêmes sources et le même compilateur, l'exécutable est identique au bit près.
 
-Une empreinte publiée au même endroit que le fichier protège d'un téléchargement abîmé, pas d'un site piraté.
+Une empreinte publiée au même endroit que le fichier protège d'un téléchargement abîmé, pas d'un site piraté. Seule votre propre compilation protège des deux.
